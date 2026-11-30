@@ -1,0 +1,10 @@
+xcelium.d/
+INCA_libs/
+*.log
+*.key
+*.dsn
+*.trn
+*.vcd
+*.shm/
+*.ucd
+*.ucdb
